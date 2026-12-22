@@ -1,0 +1,12 @@
+D:\Projects9\src\CourseWaitlist\bin\Release\net10.0\CourseWaitlist.deps.json
+D:\Projects9\src\CourseWaitlist\bin\Release\net10.0\CourseWaitlist.dll
+D:\Projects9\src\CourseWaitlist\bin\Release\net10.0\CourseWaitlist.pdb
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\CourseWaitlist.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\CourseWaitlist.AssemblyInfoInputs.cache
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\CourseWaitlist.AssemblyInfo.cs
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\CourseWaitlist.csproj.CoreCompileInputs.cache
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\CourseWaitlist.dll
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\refint\CourseWaitlist.dll
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\CourseWaitlist.pdb
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\ref\CourseWaitlist.dll
+D:\Projects9\src\CourseWaitlist\obj\Release\net10.0\CourseWa.EE242C92.Up2Date

@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourseWaitlist", "src\CourseWaitlist\CourseWaitlist.csproj", "{B71C9879-E055-4DBA-8DBF-02B8B8DA9DA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourseWaitlist.Tests", "tests\CourseWaitlist.Tests\CourseWaitlist.Tests.csproj", "{33FC4BC4-1134-4D4B-B2FE-D84EE1A2B3E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourseWaitlist.Demo", "src\CourseWaitlist.Demo\CourseWaitlist.Demo.csproj", "{E4B36E4D-8976-443C-9D11-50C37A0E11F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B71C9879-E055-4DBA-8DBF-02B8B8DA9DA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B71C9879-E055-4DBA-8DBF-02B8B8DA9DA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B71C9879-E055-4DBA-8DBF-02B8B8DA9DA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B71C9879-E055-4DBA-8DBF-02B8B8DA9DA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33FC4BC4-1134-4D4B-B2FE-D84EE1A2B3E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33FC4BC4-1134-4D4B-B2FE-D84EE1A2B3E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33FC4BC4-1134-4D4B-B2FE-D84EE1A2B3E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33FC4BC4-1134-4D4B-B2FE-D84EE1A2B3E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4B36E4D-8976-443C-9D11-50C37A0E11F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4B36E4D-8976-443C-9D11-50C37A0E11F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4B36E4D-8976-443C-9D11-50C37A0E11F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4B36E4D-8976-443C-9D11-50C37A0E11F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

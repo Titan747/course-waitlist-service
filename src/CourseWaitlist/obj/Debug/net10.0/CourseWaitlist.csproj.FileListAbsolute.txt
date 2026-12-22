@@ -1,0 +1,4 @@
+D:\Projects9\src\CourseWaitlist\obj\Debug\net10.0\CourseWaitlist.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects9\src\CourseWaitlist\obj\Debug\net10.0\CourseWaitlist.AssemblyInfoInputs.cache
+D:\Projects9\src\CourseWaitlist\obj\Debug\net10.0\CourseWaitlist.AssemblyInfo.cs
+D:\Projects9\src\CourseWaitlist\obj\Debug\net10.0\CourseWaitlist.csproj.CoreCompileInputs.cache
